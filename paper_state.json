@@ -1,26 +1,14 @@
 {
-  "cash": 150.0,
+  "cash": 250.0,
   "coins": {
-    "bitcoin": 0.0023651420289944637,
-    "ethereum": 0.40032114404506747
+    "bitcoin": 0.0013579303936856527,
+    "ethereum": 0.3692159774769005
   },
   "last_prices": {
-    "bitcoin": 49105.0,
-    "ethereum": 1584.44
+    "bitcoin": 49642.0,
+    "ethereum": 1607.45
   },
   "trades": [
-    {
-      "time": "2026-11-20T23:40:33.407102+00:00",
-      "coin": "BTC",
-      "price_usd": 58945.0,
-      "action": "HOLD"
-    },
-    {
-      "time": "2026-11-20T23:40:33.407102+00:00",
-      "coin": "ETH",
-      "price_usd": 1621.33,
-      "action": "HOLD"
-    },
     {
       "time": "2026-11-21T00:28:20.265207+00:00",
       "coin": "BTC",
@@ -3008,9 +2996,21 @@
       "coin": "ETH",
       "price_usd": 1584.44,
       "action": "PAPER BUY $50"
+    },
+    {
+      "time": "2026-12-31T22:25:40.967680+00:00",
+      "coin": "BTC",
+      "price_usd": 49642.0,
+      "action": "PAPER SELL $50.00"
+    },
+    {
+      "time": "2026-12-31T22:25:40.967680+00:00",
+      "coin": "ETH",
+      "price_usd": 1607.45,
+      "action": "PAPER SELL $50.00"
     }
   ],
   "starting_value": 1000.0,
-  "last_run": "2026-12-31T16:53:34.642840+00:00",
-  "last_total_usd": 900.43
+  "last_run": "2026-12-31T22:25:40.967680+00:00",
+  "last_total_usd": 910.91
 }
